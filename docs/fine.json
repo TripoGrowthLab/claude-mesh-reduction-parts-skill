@@ -1,0 +1,194 @@
+{
+  "grid": 768,
+  "axis_blender": "z",
+  "minimum_iou": 0.85,
+  "area_limit": 0.15,
+  "filled_smallest_bore_rejected": true,
+  "measurements": [
+    {
+      "file": "source.glb",
+      "triangles": 31234,
+      "area": 2.243978,
+      "area_change_pct": 0.0,
+      "in_frame": true,
+      "openings": 5,
+      "bores": [
+        {
+          "bore": 1,
+          "source_pixels": 63084,
+          "iou": 1.0,
+          "area_change_pct": 0.0,
+          "pass": true
+        },
+        {
+          "bore": 2,
+          "source_pixels": 3585,
+          "iou": 1.0,
+          "area_change_pct": 0.0,
+          "pass": true
+        },
+        {
+          "bore": 3,
+          "source_pixels": 3584,
+          "iou": 1.0,
+          "area_change_pct": 0.0,
+          "pass": true
+        },
+        {
+          "bore": 4,
+          "source_pixels": 3554,
+          "iou": 1.0,
+          "area_change_pct": 0.0,
+          "pass": true
+        },
+        {
+          "bore": 5,
+          "source_pixels": 3550,
+          "iou": 1.0,
+          "area_change_pct": 0.0,
+          "pass": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "target-10000.glb",
+      "triangles": 11151,
+      "area": 2.27512,
+      "area_change_pct": 1.388,
+      "in_frame": true,
+      "openings": 5,
+      "bores": [
+        {
+          "bore": 1,
+          "source_pixels": 63084,
+          "iou": 0.99675,
+          "area_change_pct": -0.22,
+          "pass": true
+        },
+        {
+          "bore": 2,
+          "source_pixels": 3585,
+          "iou": 0.97432,
+          "area_change_pct": 1.56,
+          "pass": true
+        },
+        {
+          "bore": 3,
+          "source_pixels": 3584,
+          "iou": 0.97778,
+          "area_change_pct": 1.2,
+          "pass": true
+        },
+        {
+          "bore": 4,
+          "source_pixels": 3554,
+          "iou": 0.96183,
+          "area_change_pct": 3.91,
+          "pass": true
+        },
+        {
+          "bore": 5,
+          "source_pixels": 3550,
+          "iou": 0.96127,
+          "area_change_pct": 3.97,
+          "pass": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "target-4000.glb",
+      "triangles": 4590,
+      "area": 2.261155,
+      "area_change_pct": 0.765,
+      "in_frame": true,
+      "openings": 5,
+      "bores": [
+        {
+          "bore": 1,
+          "source_pixels": 63084,
+          "iou": 0.99402,
+          "area_change_pct": -0.58,
+          "pass": true
+        },
+        {
+          "bore": 2,
+          "source_pixels": 3585,
+          "iou": 0.98867,
+          "area_change_pct": 0.7,
+          "pass": true
+        },
+        {
+          "bore": 3,
+          "source_pixels": 3584,
+          "iou": 0.99003,
+          "area_change_pct": 0.5,
+          "pass": true
+        },
+        {
+          "bore": 4,
+          "source_pixels": 3554,
+          "iou": 0.98474,
+          "area_change_pct": 1.32,
+          "pass": true
+        },
+        {
+          "bore": 5,
+          "source_pixels": 3550,
+          "iou": 0.97815,
+          "area_change_pct": 1.44,
+          "pass": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "target-1000.glb",
+      "triangles": 1024,
+      "area": 2.253188,
+      "area_change_pct": 0.41,
+      "in_frame": true,
+      "openings": 5,
+      "bores": [
+        {
+          "bore": 1,
+          "source_pixels": 63084,
+          "iou": 0.98698,
+          "area_change_pct": -1.08,
+          "pass": true
+        },
+        {
+          "bore": 2,
+          "source_pixels": 3585,
+          "iou": 0.93929,
+          "area_change_pct": 4.04,
+          "pass": true
+        },
+        {
+          "bore": 3,
+          "source_pixels": 3584,
+          "iou": 0.94263,
+          "area_change_pct": 4.07,
+          "pass": true
+        },
+        {
+          "bore": 4,
+          "source_pixels": 3554,
+          "iou": 0.9601,
+          "area_change_pct": 3.18,
+          "pass": true
+        },
+        {
+          "bore": 5,
+          "source_pixels": 3550,
+          "iou": 0.96061,
+          "area_change_pct": 3.3,
+          "pass": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "recommended": "target-1000.glb"
+}
