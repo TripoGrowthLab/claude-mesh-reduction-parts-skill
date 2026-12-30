@@ -1,0 +1,44 @@
+{
+  "generation_prompt": "Precision mechanical mounting flange, one thick machined circular steel disk with a big cylindrical center bore and four evenly spaced drilled bolt through-holes around the rim, beveled outer lip, symmetrical raised ring. Open voids visible all the way through, single hard surface CAD style object, no bolts, no stand.",
+  "tasks": [
+    {
+      "task_type": "text_to_model",
+      "model_version": "v3.5-20261108",
+      "status": "success",
+      "create_time": "2026-12-30T19:08:27.708Z",
+      "finish_time": "2026-12-30T19:09:58.367Z",
+      "family": "hd",
+      "texture": false
+    },
+    {
+      "task_type": "remesh_model",
+      "model_version": "P-v4.0-20261209",
+      "status": "success",
+      "create_time": "2026-12-30T19:10:04.246Z",
+      "finish_time": "2026-12-30T19:10:29.536Z",
+      "quad": false,
+      "do_bake": false,
+      "face_limit": 10000
+    },
+    {
+      "task_type": "remesh_model",
+      "model_version": "P-v4.0-20261209",
+      "status": "success",
+      "create_time": "2026-12-30T19:10:37.244Z",
+      "finish_time": "2026-12-30T19:10:49.316Z",
+      "quad": false,
+      "do_bake": false,
+      "face_limit": 4000
+    },
+    {
+      "task_type": "remesh_model",
+      "model_version": "P-v4.0-20261209",
+      "status": "success",
+      "create_time": "2026-12-30T19:10:59.883Z",
+      "finish_time": "2026-12-30T19:11:09.775Z",
+      "quad": false,
+      "do_bake": false,
+      "face_limit": 1000
+    }
+  ]
+}
