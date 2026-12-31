@@ -1,5 +1,17 @@
 # Flange · measured reductions
 
+**English** · [简体中文](results.zh.md)
+
+**Which mesh should I keep?** For an overview, all five bores remain open on the 1,024-triangle mesh. If each opening must preserve at least 95% mask overlap with at most 4% area change, keep the 4,590-triangle mesh.
+
+| What you see | What to check next |
+| --- | --- |
+| Whole-part area barely changes, but a hole looks smaller | Inspect the worst individual opening in the [strict report](tight.json). |
+| A visible groove disappears from the count | Look straight down the bore axis. A ray must travel through the entire part. |
+| A result just clears the cutoff | Compare the same settings at two grid sizes. Recheck the original alignment before changing tolerances. |
+
+## Measured reductions
+
 31 December 2026 UTC+8 · Blender 5.2.2 · 512² rays per view · [UTC run data](run.json) · [commands](workflow.md)
 
 | Method | Triangles | Surface area Δ | Open holes | Worst bore IoU | Max absolute bore area Δ | Default check |
